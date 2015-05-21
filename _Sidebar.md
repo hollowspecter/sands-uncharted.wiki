@@ -1,3 +1,7 @@
 * [[Home|Home]]
 * [[Game Overview|Game Overview]]
 * [[Gameplay and Mechanics|Gameplay and Mechanics]]
+    * [[Gameplay|Gameplay]]
+    * [[Mechanics|Mechanics]]
+    * [[Game Options|Game Options]]
+    * [[Replaying and Saving|Replaying and Saving]]
