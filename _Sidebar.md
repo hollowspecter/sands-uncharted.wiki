@@ -7,7 +7,7 @@
     * [[Replaying and Saving|Replaying and Saving]]
 * [[Story, Setting and Character]]
     * [[Story and Narrative]]
-    * [[Game World]]
+    * [[Gameworld]]
     * [[Characters]]
 * [[Worldsections|Worldsections]]
 * [[Interface|Interface]]
