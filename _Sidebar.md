@@ -16,4 +16,4 @@
     * [[Audio|Audio]]
     * [[Help System|Help System]]
 * [[Technical|Technical]]
-* [[Game Art||Game Art]]
+* [[Game Art||Game-Art]]
