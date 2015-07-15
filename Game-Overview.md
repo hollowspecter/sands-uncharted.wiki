@@ -1,6 +1,10 @@
 # Vision Statement
 
-The deserts are known to be one of the most life-threatening areas of land. With little to no vegetation, whether it is a dry or frozen, deserts are hostile to almost every form of life.
+The deserts are known to be one of the most life-threatening areas of land. With little to no vegetation, whether it is a dry or frozen, deserts are hostile to almost every form of life. In [game] starts off with the main character finding themselves in the middle of nowhere, with no clues or inventory other than their pen, a large piece of parchment and a letter stating that it is their duty to map this unknown desert.  
+This sole mission is the drive to explore and travel the vast lands of different deserts and its cultures through day and night. The game will star Nomads and moving cities, rich cultures and outcasts and a variety of ocean-inspired and sometimes hostile fauna.  
+
+
+
 
 Kurzfassung des Stoffs und des USP  auf ½ bis eine A4-Seite. 
 
