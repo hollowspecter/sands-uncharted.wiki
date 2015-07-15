@@ -4,7 +4,7 @@ The deserts are known to be one of the most life-threatening areas of land. With
 
 This sole mission is the drive to explore and travel the vast lands of different deserts and its cultures through day and night. The game will star Nomads and moving cities, rich cultures and outcasts and a variety of ocean-inspired and sometimes hostile fauna.
 
-In order to survive, the protagonist has to trade with merchants and fight off creatures like sand sharks. The most important mission will be to complete the map of the desert by exploring beautiful landmarks, mountains and cities while traveling in various ways, such as mounts, sand-rays or sand-gliders.
+In order to survive, the protagonist has to trade with merchants and fight off creatures like sand sharks. The most important mission will be to complete the map of the desert by exploring beautiful landmarks, mountains and cities while traveling in various ways, such as mounts, sand-rays or sand-gliders. But soon, a bigger plot behind this mission and the client will be revealed.
 
 # Feature List
 
@@ -35,4 +35,5 @@ Since the game is a Bachelor project of two programmers and one designer, differ
 * dynamic sand particle systems for simulation dust and sand storms
 * various lighting techniques to ensure beautiful scenes during interesting moments of a day (sundown, twilight, sunrise etc.)
 
-
+# Synopsis
+The foreign main character starts off with no memory or knowledge about his past, the lands and the mission they are given as a letter. Sooner or later they get to know the lands and different cultures, finding out that there where people before them: Ordered to map the last unknown piece of earth. By completing the map and connecting crucial landmarks, they will be steered to a final destination. They will discover that the client is actually a brutal imperialist, who tries to conquer the last piece and the only way to save the people and the land from exploitation and modern fatal industrialization, is to destroy the crucial knowledge and burn the map for good.
