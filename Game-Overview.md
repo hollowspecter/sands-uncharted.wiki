@@ -4,13 +4,13 @@ The deserts are known to be one of the most life-threatening areas of land. With
 
 This sole mission is the drive to explore and travel the vast lands of different deserts and its cultures through day and night. The game will star Nomads and moving cities, rich cultures and outcasts and a variety of ocean-inspired and sometimes hostile fauna.
 
-In order to survive, the protagonist has to trade with merchants and fight off creatures like sand sharks. The most important mission will be to complete the map of the desert by exploring beautiful landmarks, mountains and cities while traveling in various ways, such as mounts, sandrays or sandgliders.
+In order to survive, the protagonist has to trade with merchants and fight off creatures like sand sharks. The most important mission will be to complete the map of the desert by exploring beautiful landmarks, mountains and cities while traveling in various ways, such as mounts, sand-rays or sand-gliders.
 
 # Feature List
 
 * 3rd person view
 * Seamless streaming of an open world
-* Travel around by foot, sandboards, mounts or vehicles
+* Travel around by foot, sand-boards, mounts or vehicles
 * Orientate and map the areas using natives, stars, landmarks, streets
 * The protagonist can only carry a limited number items on their body and mounts
 * Global illumination and the day-night-cycle will change the lighting of the desert every hour
@@ -22,15 +22,17 @@ In order to survive, the protagonist has to trade with merchants and fight off c
 
 # Genre
 
-Genrebezeichnungen können je nach Status des Projektes einschränken, dennoch ist eine zumindest grobe Festlegung sinnvoll für die Einschätzung der Zielgruppe. Falls es sich um ein Serious Game Konzept handelt, sollte dem Konzept im 2. Teil (Game Perspectives) ein didaktisches Konzept hinzugefügt werden.
+[game] is a 3rd Person exploration game with different components of an RPG and a survival game.
 
 # Target Audience / Objectives
-Junge Menschen, Leute die schonmal Videospiele gespielt haben, 
-Forschungs/Moralische 
-Wüste
-kulturelle Probleme
-Bachelor Themen
 
+The target audience is mainly people who can see video games also as an art.
 
+[game] outlines various cultural problems by exploring different civilizations and their relationships. Racism and discrimination in various forms will be researched by the narrative of this game.
+Since the game is a Bachelor project of two programmers and one designer, different simulations will be researched and explored through this game:
+* dynamic sand simulation in different ways, i.e. several layers of geometry shader
+* procedurally generated sand maps/dunes using flow maps
+* dynamic sand particle systems for simulation dust and sand storms
+* various lighting techniques to ensure beautiful scenes during interesting moments of a day (sundown, twilight, sunrise etc.)
 
 
