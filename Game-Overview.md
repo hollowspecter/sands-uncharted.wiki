@@ -1,6 +1,7 @@
-In diesem Teil fasst man sich möglichst kurz, da er oft als Pitching Document verwendet wird. 2-5 Seiten (ca. 10 Minuten Lesezeit) sind optimal: hier bekommt der Leser erst einmal einen kurzen Eindruck vom Spiel.
-
 # Vision Statement
+
+The deserts are known to be one of the most life-threatening areas of land. With little to no vegetation, whether it is a dry or frozen, deserts are hostile to almost every form of life.
+
 Kurzfassung des Stoffs und des USP  auf ½ bis eine A4-Seite. 
 
 Zusammenfassung der Idee
