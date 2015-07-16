@@ -39,5 +39,5 @@ Since the game is a Bachelor project of two programmers and one designer, differ
 * various lighting techniques to ensure beautiful scenes during interesting moments of a day (sundown, twilight, sunrise etc.)
 
 # Synopsis
-The foreign main character starts off with no memory or knowledge about his past, the lands and the mission they are given as a letter. Sooner or later they get to know the lands and different cultures, finding out that there where people before them:   
+The foreign main character starts off with no memory or knowledge about their past, the lands and the mission they are given as a letter. Sooner or later they get to know the lands and different cultures, finding out that there where people before them:   
 Ordered to map the last unknown piece of earth. By completing the map and connecting crucial landmarks, they will be steered to a final destination. They will discover that the client is actually a brutal imperialist, who tries to conquer the last piece and the only way to save the people and the land from exploitation and modern fatal industrialization, is to destroy the crucial knowledge and burn the map for good.
