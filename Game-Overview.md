@@ -47,4 +47,4 @@ Ordered to map the last unknown piece of earth. By completing the map and connec
 The style of clothing and cities is inspired by the cultures of North Africa, Arabia and India.
 The Art style features simple textures with shaders that make every scene look like a new painting with the right lighting. The coloring is mostly pastel.
 ![A reference](https://s-media-cache-ak0.pinimg.com/736x/f0/7e/13/f07e138f41286778e3de10c2f25853dd.jpg)
-> https://www.artstation.com/artwork/sacred-procession
+> A visual inspiration called "Sacred Procession" by Jose MARTINS aka JSM: https://www.artstation.com/artwork/sacred-procession
