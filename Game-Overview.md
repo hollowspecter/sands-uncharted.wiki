@@ -11,7 +11,10 @@ In order to survive, the protagonist has to trade with merchants and fight off c
 * 3rd person view
 * Seamless streaming of an open world
 * Travel around by foot, sand-boards, mounts or vehicles
-* Orientate and map the areas using natives, stars, landmarks, streets
+* Gather and trade resources around the world
+* Combine food to get more efficient meals and prevent starving
+* There is no death, but you can starve or faint from health loss and awake in obscure situations
+* Orientate and map the areas using stars, landmarks, streets and help from natives
 * The protagonist can only carry a limited number items on their body and mounts
 * Global illumination and the day-night-cycle will change the lighting of the desert every hour
 * Flee, fight off or tame the animal life
