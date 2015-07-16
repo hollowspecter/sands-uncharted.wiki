@@ -1,4 +1,4 @@
-# Vision Statement
+## Vision Statement
 
 The deserts are known to be one of the most life-threatening areas of land. With little to no vegetation, whether it is a dry or frozen, deserts are hostile to almost every form of life. In [game] starts off with the main character finding themselves in the middle of nowhere, with no clues or inventory other than their pen, a large piece of parchment and a letter stating that it is their duty to map this unknown desert.  
 
@@ -6,7 +6,7 @@ This sole mission is the drive to explore and travel the vast lands of different
 
 In order to survive, the protagonist has to trade with merchants and fight off creatures like sand sharks. The most important mission will be to complete the map of the desert by exploring beautiful landmarks, mountains and cities while traveling in various ways, such as mounts, sand-rays or sand-gliders. But soon, a bigger plot behind this mission and the client will be revealed.
 
-# Feature List
+## Feature List
 
 * 3rd person view
 * Seamless streaming of an open world
@@ -23,11 +23,11 @@ In order to survive, the protagonist has to trade with merchants and fight off c
 * Advanced sand simulation
 * No interface or HUD: The inventory will be visible on the characters body all the time
 
-# Genre
+## Genre
 
 [game] is a 3rd Person exploration game with different components of an RPG and a survival game.
 
-# Target Audience / Objectives
+## Target Audience / Objectives
 
 The target audience is mainly people who can see video games also as an art.
 
@@ -38,11 +38,11 @@ Since the game is a Bachelor project of two programmers and one designer, differ
 * dynamic sand particle systems for simulation dust and sand storms
 * various lighting techniques to ensure beautiful scenes during interesting moments of a day (sundown, twilight, sunrise etc.)
 
-# Synopsis
+## Synopsis
 The foreign main character starts off with no memory or knowledge about their past, the lands and the mission they are given as a letter. Sooner or later they get to know the lands and different cultures, finding out that there where people before them:   
 Ordered to map the last unknown piece of earth. By completing the map and connecting crucial landmarks, they will be steered to a final destination. They will discover that the client is actually a brutal imperialist, who tries to conquer the last piece and the only way to save the people and the land from exploitation and modern fatal industrialization, is to destroy the crucial knowledge and burn the map for good.
 
-# Look and Feel
+## Look and Feel
 [game] will portrait the desert both as a terrifying wildlife of heat with endless dunes of sand and a beautiful place with atmospheric lighting. Every culture and tribe features their own animal-inspired mask, making them visibly one and placing the player clearly into the foreigners position.
 The style of clothing and cities is inspired by the cultures of North Africa, Arabia and India.
 The Art style features simple textures with shaders that make every scene look like a new painting with the right lighting. The coloring is mostly pastel.
