@@ -41,3 +41,10 @@ Since the game is a Bachelor project of two programmers and one designer, differ
 # Synopsis
 The foreign main character starts off with no memory or knowledge about their past, the lands and the mission they are given as a letter. Sooner or later they get to know the lands and different cultures, finding out that there where people before them:   
 Ordered to map the last unknown piece of earth. By completing the map and connecting crucial landmarks, they will be steered to a final destination. They will discover that the client is actually a brutal imperialist, who tries to conquer the last piece and the only way to save the people and the land from exploitation and modern fatal industrialization, is to destroy the crucial knowledge and burn the map for good.
+
+# Look and Feel
+[game] will portrait the desert both as a terrifying wildlife of heat with endless dunes of sand and a beautiful place with atmospheric lighting. Every culture and tribe features their own animal-inspired mask, making them visibly one and placing the player clearly into the foreigners position.
+The style of clothing and cities is inspired by the cultures of North Africa, Arabia and India.
+The Art style features simple textures with shaders that make every scene look like a new painting with the right lighting. The coloring is mostly pastel.
+![A reference](https://s-media-cache-ak0.pinimg.com/736x/f0/7e/13/f07e138f41286778e3de10c2f25853dd.jpg)
+> https://www.artstation.com/artwork/sacred-procession
