@@ -1,5 +1,3 @@
-# Gameplay
-
 This section will look at how Sands Uncharted will be played.
 
 ## Game Progression
