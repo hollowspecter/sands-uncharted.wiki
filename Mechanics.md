@@ -5,8 +5,8 @@ The sand simulation will be implemented with a flowmap making it similar to wate
 ### Day and Night cycle
 One day and night cycle will last around 20-30 minutes, which is pretty long when assuming that the player will player about 1-2 hours per session, while the day takes about two thirds of one period. The long cycle will give the player a sense of vastness of the desert and the unimportance of themselves. Also a longer period makes the most special moments of a daycycle even more memorable, especially in unsual locations.
 
-[[https://s-media-cache-ak0.pinimg.com/736x/d3/db/a0/d3dba0c033700a1c7d5c3f9964b8a065.jpg|width=200px]]
-[[https://s-media-cache-ak0.pinimg.com/736x/56/1d/3f/561d3f2d494a197e73e778627851cd3b.jpg|width=200px]]
+[[https://s-media-cache-ak0.pinimg.com/736x/d3/db/a0/d3dba0c033700a1c7d5c3f9964b8a065.jpg|width=300px]]
+[[https://s-media-cache-ak0.pinimg.com/736x/56/1d/3f/561d3f2d494a197e73e778627851cd3b.jpg|width=300px]]
 > Left: Desert Night sky, Port Stephens, New South Wales, Australia  by http://inspiration.hasanhabib.me/post/31796934413/serialthrillerinspiration-desert-sky
 > Right: Australia, found by http://mackenziesebastian.tumblr.com/?og=1
 ![ref1](https://s-media-cache-ak0.pinimg.com/736x/d3/db/a0/d3dba0c033700a1c7d5c3f9964b8a065.jpg)
