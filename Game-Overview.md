@@ -1,4 +1,4 @@
-1. [#vision-statement|Vision Statement]
+1. [Vision Statement](#vision-statement)
 
 ## Vision Statement
 
