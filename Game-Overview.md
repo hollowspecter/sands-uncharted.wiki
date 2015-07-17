@@ -1,4 +1,9 @@
 1. [Vision Statement](#vision-statement)
+2. [Feature List](#feature-list)
+3. [Genre](#genre)
+4. [Target Audience / Objectives](#target-audience--objectives)
+5. [Synopsis](#synopsis)
+6. [Look and Feel](#look-and-feel)
 
 ## Vision Statement
 
