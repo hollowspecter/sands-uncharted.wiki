@@ -21,6 +21,7 @@ inventar rad für die sachen, die man am körper tragen kann!
 ## Charting
 ### Free painting
 ### Stamping
+### Bestiary
 ## Combat
  If there is combat or even conflict, how is this specifically modeled?
 ## Death
