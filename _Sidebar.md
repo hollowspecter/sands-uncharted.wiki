@@ -9,6 +9,7 @@
     * [[Story and Narrative]]
     * [[Gameworld]]
     * [[Characters]]
+    * [[Wildlife]]
 * [[Worldsections|Worldsections]]
 * [[Interface|Interface]]
     * [[Visual System|Visual System]]
