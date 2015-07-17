@@ -1,7 +1,16 @@
 ## Physics
-### Sand Simulation
-sand will flow, wind, can slide slowly down sand unless you have a sand board
+The physics will be standard with a slightly lighter gravity, making it softer to jump and slide around than reality would allow. Wind and sand simulations inspirit the dead desert to a lively space and makes moving around with sand gliders or sand boards fun.
+The sand simulation will be implemented with a flowmap making it similar to water. Moving around the sand will leave tracks that get blurred over time.
+
+### Day and Night cycle
+One day and night cycle will last around 20-30 minutes, which is pretty long when assuming that the player will player about 1-2 hours per session, while the day takes about two thirds of one period. The long cycle will give the player a sense of vastness of the desert and the unimportance of themselves. Also a longer period makes the most special moments of a daycycle even more memorable, especially in unsual locations.
+
+![ref1](https://s-media-cache-ak0.pinimg.com/736x/d3/db/a0/d3dba0c033700a1c7d5c3f9964b8a065.jpg)
+> Desert Night sky, Port Stephens, New South Wales, Australia  by http://inspiration.hasanhabib.me/post/31796934413/serialthrillerinspiration-desert-sky
+
+### Sand and dust storms
 ## Movement
+jumping and climbing
 ### Travelling
 with a mount or vehicle (you can park vehicles)
 ## Objects
