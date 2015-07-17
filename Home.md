@@ -1,3 +1,3 @@
-# The Desert Project (WIP)
+# Sands Uncharted (WIP)
 
-This is the Game Design Document Wiki of the Desert Project (worktitle)
+This is the Game Design Document Wiki of Sands Uncharted (worktitle)
