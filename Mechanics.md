@@ -9,7 +9,6 @@ One day and night cycle will last around 20-30 minutes, which is pretty long whe
 [[https://s-media-cache-ak0.pinimg.com/736x/56/1d/3f/561d3f2d494a197e73e778627851cd3b.jpg|width=300px]]
 > Left: Desert Night sky, Port Stephens, New South Wales, Australia  by http://inspiration.hasanhabib.me/post/31796934413/serialthrillerinspiration-desert-sky
 > Right: Australia, found by http://mackenziesebastian.tumblr.com/?og=1
-![ref1](https://s-media-cache-ak0.pinimg.com/736x/d3/db/a0/d3dba0c033700a1c7d5c3f9964b8a065.jpg)
 
 ### Sand storms
 Randomly sand storms can occur, making the exploration nearly impossible. Lots of fog will blur the sight, the strong wind will push all physical objects, including the main character. The player can gather and equip sand storm gear to weaken the effects.
