@@ -22,8 +22,10 @@ jumping and climbing
 with a mount or vehicle (you can park vehicles)
 ### Catsquirrel Companian movement
 In a side-quest the main character can find (or eat) a new best friend: a flying catsquirrel. The catsquirrel is a hybrid animal combining cats and a flying squirrel. This animal will follow you on your shoulder or in your backpack forever, unless the player chooses to use it as food just like a lot of other animals. The catsquirrel can be used as a livin boomerang, optaining light animals from far away.
+
 [[https://s-media-cache-ak0.pinimg.com/736x/50/90/ac/5090ac08d4deaa5b467fb3c782e35474.jpg|]]
 > A reference for a hybrid cat squirrel: https://www.pinterest.com/pin/310678074265311615/ (source unknown)
+
 ## Objects
 ### Picking Up Objects
 ### Dropping Objects
