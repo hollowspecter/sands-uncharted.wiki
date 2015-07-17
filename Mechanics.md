@@ -12,6 +12,8 @@ One day and night cycle will last around 20-30 minutes, which is pretty long whe
 
 ### Sand storms
 Randomly sand storms can occur, making the exploration nearly impossible. Lots of fog will blur the sight, the strong wind will push all physical objects, including the main character. The player can gather and equip sand storm gear to weaken the effects.
+[[https://s-media-cache-ak0.pinimg.com/736x/05/5a/1a/055a1a6e9683bd05ad42361b210ebac5.jpg|width = 400px]]
+> Sand storm reference by Eduardo Pena, https://www.artstation.com/artwork/desert-2bd68bc8-9f82-4679-90f6-fd156f4b95a3
 
 ## Movement
 jumping and climbing
