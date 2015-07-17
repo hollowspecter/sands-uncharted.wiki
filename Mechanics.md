@@ -1,5 +1,22 @@
-# Mechanics
-
-Kartographie Ding Handel Resource Gathering Exploration Verhungern -> Sterben, dass man irgendwo anders auftaucht Kämpfen / Fight or flight Reisen -> Fortbewegungsmittel
-
-# thirdperson
+## Physics
+## Movement
+### Travelling
+## Objects
+### Picking Up Objects
+### Putting Objects into inventory
+### Taking Objects out of inventory
+### Cooking
+### Eating
+## Actions
+### Switches and Buttons
+### Talking
+### Reading
+### Trading with merchants
+## Charting
+### Free painting
+### Stamping
+## Combat
+ If there is combat or even conflict, how is this specifically modeled?
+## Death
+## Economy
+What is the economy of the game? How does it work?
