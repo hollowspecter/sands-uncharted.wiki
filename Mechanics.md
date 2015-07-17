@@ -5,10 +5,13 @@ The sand simulation will be implemented with a flowmap making it similar to wate
 ### Day and Night cycle
 One day and night cycle will last around 20-30 minutes, which is pretty long when assuming that the player will player about 1-2 hours per session, while the day takes about two thirds of one period. The long cycle will give the player a sense of vastness of the desert and the unimportance of themselves. Also a longer period makes the most special moments of a daycycle even more memorable, especially in unsual locations.
 
+[[https://s-media-cache-ak0.pinimg.com/736x/d3/db/a0/d3dba0c033700a1c7d5c3f9964b8a065.jpg|width=100px]]
 ![ref1](https://s-media-cache-ak0.pinimg.com/736x/d3/db/a0/d3dba0c033700a1c7d5c3f9964b8a065.jpg)
 > Desert Night sky, Port Stephens, New South Wales, Australia  by http://inspiration.hasanhabib.me/post/31796934413/serialthrillerinspiration-desert-sky
 
-### Sand and dust storms
+### Sand storms
+Randomly sand storms can occur, making the exploration nearly impossible. Lots of fog will blur the sight, the strong wind will push all physical objects, including the main character. The player can gather and equip sand storm gear to weaken the effects.
+
 ## Movement
 jumping and climbing
 ### Travelling
