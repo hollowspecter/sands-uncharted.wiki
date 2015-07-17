@@ -15,6 +15,8 @@ cartograph everything
 am ende, große sachen verbinden, kreuz -> finale
 karte wird verbrannt
 größerer konflikt: herrscher aus eigenem land
+feindlichkeit über die ressourcen zwischen den verschiedenen 
 plott aufdecken
 
 ## Play Flow
+How does the game flow for the game player
