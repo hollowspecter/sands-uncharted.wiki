@@ -1,3 +1,5 @@
+1. [#vision-statement|Vision Statement]
+
 ## Vision Statement
 
 The deserts are known to be one of the most life-threatening areas of land. With little to no vegetation, whether it is a dry or frozen, deserts are hostile to almost every form of life. Sand Uncharted starts off with the main character finding themselves in the middle of nowhere, with no clues or inventory other than their pen, a large piece of parchment and a letter stating that it is their duty to map this unknown desert.  
