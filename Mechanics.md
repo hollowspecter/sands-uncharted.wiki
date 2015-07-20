@@ -1,13 +1,13 @@
 1. [Physics](#physics)
 2. [Day and Night cycle](#day-and-night-cycle)
 3. [Sand storms](#sand-storms)
-4. [Movement](#Movement)
-5. [Objects](#Objects)
+4. [Movement](#movement)
+5. [Objects](#objects)
 6. [Actions](#actions)
-7. [Charting](#Charting)
-8. [Combat](#Combat)
-9. [Death](#Death)
-10. [Economy](#Economy)
+7. [Charting](#charting)
+8. [Combat](#combat)
+9. [Death](#death)
+10. [Economy](#economy)
 
 ## Physics
 The physics will be standard with a slightly lighter gravity, making it softer to jump and slide around than reality would allow. Wind and sand simulations inspirit the dead desert to a lively space and makes moving around with sand gliders or sand boards fun.
