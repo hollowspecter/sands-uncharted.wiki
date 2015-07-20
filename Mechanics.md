@@ -1,16 +1,14 @@
 1. [Physics](#physics)
-2. [Day and Night cycle](#day-and-night-cycle)
-3. [Sand storms](#sand-storms)
-4. [Movement](#movement)
-5. [Objects](#objects)
-6. [Actions](#actions)
-7. [Charting](#charting)
-8. [Orientating](#orientating)
-9. [Combat](#combat)
-10. [Death](#death)
-11. [Economy](#economy)
+2. [Movement](#movement)
+3. [Objects](#objects)
+4. [Actions](#actions)
+5. [Charting](#charting)
+6. [Orientating](#orientating)
+7. [Combat](#combat)
+8. [Death](#death)
+9. [Economy](#economy)
 
-## Physics
+## 1. Physics
 The physics will be standard with a slightly lighter gravity, making it softer to jump and slide around than reality would allow. Wind and sand simulations inspirit the dead desert to a lively space and makes moving around with sand gliders or sand boards fun.
 The sand simulation will be implemented with a flow map making it similar to water. Moving around the sand will leave tracks that get blurred over time.
 
@@ -27,7 +25,7 @@ Randomly sand storms can occur, making the exploration nearly impossible. Lots o
 [[https://s-media-cache-ak0.pinimg.com/736x/05/5a/1a/055a1a6e9683bd05ad42361b210ebac5.jpg|width = 400px]]
 > Sand storm reference by Eduardo Pena, https://www.artstation.com/artwork/desert-2bd68bc8-9f82-4679-90f6-fd156f4b95a3
 
-## Movement
+## 2. Movement
 The main character moves in a basic 3rd-person game-way. When they run towards climbable edges, they climb automatically without the player having to push any more keys or buttons. They can also jump to make it more fun to experience the terrain and enable platforming areas. 
 
 ### Traveling
@@ -62,7 +60,7 @@ In a side-quest the main character can find (or eat) a new best friend: a flying
 [[https://s-media-cache-ak0.pinimg.com/736x/50/90/ac/5090ac08d4deaa5b467fb3c782e35474.jpg|]]
 > A reference for a hybrid cat squirrel: https://www.pinterest.com/pin/310678074265311615/ (source unknown)
 
-## Objects
+## 3. Objects
 
 This section is all about items and objects the player can interact with.
 
@@ -98,7 +96,7 @@ The player can only choose to cook on designated cooking places like campfires o
 ### Eating and Starving
 When eating, the players free or last used hand is occupied by the food time. The character can eat and walk or interact in the same time. If the main character hasn't eaten for a while, they get weaker and it is reflected by their stance. They will occasionally rub their belly and will stare at food items, when they are around. If the main character stopped eating for too long, you will starve. For the effects of starvation, read the passage of [death](#death)
 
-## Actions
+## 4. Actions
 Actions are usually performed in two different ways:
 1. Pressing the designated action button to open doors or other
 2. Using an item (i.e. your staff to hit things like big levers)
@@ -112,7 +110,7 @@ Lots of the rather small story parts are told through ancient or mural art which
 ### Trading with merchants
 The currency of the game is gold dust. All merchants accept and compensate with it. Every merchant will be marked by the merchants flag and every shop features a so called merchant sheet where all the information of the trades are on. The merchant sheet will visualize, for what resources this merchant is paying a higher and a lower price. The player can either choose to buy goods paying with gold dust or trading in with collected resources.
 
-## Charting
+## 5. Charting
 The heart of the game is to complete the map of the desert. For this, the main character has a big piece of parchment paper with them from the beginning. When the charting-mode is activated by pressing a designated button or key, the paper will be laid out by the main character in front of them and the camera will zoom in, making only the paper visible for the player.
 
 There are two modes you can paint the paper with:
@@ -137,7 +135,7 @@ There will be a stamp eraser, where you can remove stamps individually, but it i
 ### Bestiary
 The bestiary is a reference book for all the creatures in Sands Uncharted. The main character starts off with an empty book, but every time he encounters an animal, the pages will automatically be added. For every animal there are two dedicated pages. While the left side for the details on habitat, size and behavior, the right side remains with a very simplified pencil sketch. The player can choose to free paint the rest of the creature. That way, every game has its very own bestiary.
 
-## Orientating
+## 6. Orientating
 In order to be able to chart the lands the player has to learn to orientate himself using different techniques introduced by the game. Since the game should not be designed to frustrate the player, they are given a hint on where his last steps were and where his current position is on their map. That way, even if lost, at least they know they are not walking in circles.
 
 There are different ways to orientate in the world:
@@ -155,7 +153,7 @@ Once you paid for the compass, it will always appear on your map pointing it in 
 
 Also the player can pay for direct information on your map. For example they can pay to have an NPC to mark a special location on your map.
 
-## Combat
+## 7. Combat
 Combat is only against hostile creatures or people. While animals can change their mind about whether or not they want to attack you or not, depending on how aggressive you are, hostile people will always attack you.
 
 The combat system is action-based and will start as soon as an enemy is close enough. The battle will be introduced by a reoccurring battle soundtrack signaling the player that they are in danger. Therefore, the music will stop, when the main character is out of danger either by successfully fleeing, defeating or taming.
@@ -171,6 +169,6 @@ The main character starts of with a fairly simple wooden staff mostly for travel
 ### Taming animals
 You can tame an animal to use it as a mount. Some animals will shy away, or some will attack you. The key to taming is finding or creating the right food to attract and befriend an animal. After befriending a mountable animal, it automatically will be your mount and behaves like one.
 
-## Death
-## Economy
+## 8. Death
+## 9. Economy
 What is the economy of the game? How does it work?
