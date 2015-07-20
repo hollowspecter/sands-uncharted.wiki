@@ -20,22 +20,24 @@ The main character moves in a basic 3rd-person game-way. When they run towards c
 
 ### Travelling
 One main feature is traveling around. Although the player starts of with no vehicle or other aid to move around, they can obtain various mounts or vehicles.
+All the mounts and vehicles can be parked in front of bigger cities to be saved for longer periods of times of absence.
 
 #### Mounts
 A sand ray to surf the dunes.
+
 [[http://vignette2.wikia.nocookie.net/hunterblade/images/1/14/Sand_Ray.jpg|width=300px]]
 >A sand ray, screenshot taken from Hunter Blade, http://hunterblade.wikia.com/wiki/Sand_Ray
 
 Classic walking mounts that are as common as camels but not quite camels.
+
 [[https://s-media-cache-ak0.pinimg.com/736x/19/b5/b5/19b5b59a2ea716dc1c18db9f0a7c9141.jpg|width=300px]]
 >A Camel dragon by rossdraws http://rossdraws.deviantart.com/art/Some-Camel-Dragon-thing-505948381
 
 #### Vehicles
 A sand board to surf downhill, can be carried with your backpack without taking up to much space.
-[[http://i.huffpost.com/gen/1152897/images/o-SANDBOARDING-facebook.jpg|width=500px]]
->Sanboards http://www.huffingtonpost.com/minitime/5-places-to-go-sandboarding_b_3314440.html
 
-with a mount or vehicle (you can park vehicles)
+[[http://i.huffpost.com/gen/1152897/images/o-SANDBOARDING-facebook.jpg|width=500px]]
+>Sandboards http://www.huffingtonpost.com/minitime/5-places-to-go-sandboarding_b_3314440.html
 ### Catsquirrel Companian movement
 In a side-quest the main character can find (or eat) a new best friend: a flying catsquirrel. The catsquirrel is a hybrid animal combining cats and a flying squirrel. This animal will follow you on your shoulder or in your backpack forever, unless the player chooses to use it as food just like a lot of other animals. The catsquirrel can be used as a livin boomerang, optaining light animals from far away.
 
