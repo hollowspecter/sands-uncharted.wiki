@@ -23,7 +23,7 @@ One main feature is traveling around. Although the player starts of with no vehi
 
 #### Mounts
 A sand ray to surf the dunes.
-[[http://vignette2.wikia.nocookie.net/hunterblade/images/1/14/Sand_Ray.jpg/revision/latest?cb=20110830024752|width=300px]]
+[[http://vignette2.wikia.nocookie.net/hunterblade/images/1/14/Sand_Ray.jpg|width=300px]]
 >A sand ray, screenshot taken from Hunter Blade, http://hunterblade.wikia.com/wiki/Sand_Ray
 
 Classic walking mounts that are as common as camels but not quite camels.
