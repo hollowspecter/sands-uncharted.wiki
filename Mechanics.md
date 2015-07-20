@@ -137,7 +137,15 @@ There will be a stamp eraser, where you can remove stamps individually, but it i
 The bestiary is a reference book for all the creatures in Sands Uncharted. The main character starts off with an empty book, but every time he encounters an animal, the pages will automatically be added. For every animal there are two dedicated pages. While the left side for the details on habitat, size and behavior, the right side remains with a very simplified pencil sketch. The player can choose to free paint the rest of the creature. That way, every game has its very own bestiary.
 
 ## Combat
- If there is combat or even conflict, how is this specifically modeled?
+Combat is only against hostile creatures or people. While animals can change their mind about whether or not they want to attack you or not, depending on how aggressive you are, hostile people will always attack you.
+
+The combat system is action-based and will start as soon as an enemy is close enough. The battle will be introduced by a reoccurring battle soundtrack signaling the player that they are in danger. Therefore, the music will stop, when the main character is out of danger either by successfully fleeing, defeating or taming.
+
+The main characters weapon type is a staff. Since the game is not focusing on combat and battling, the player will not learn hundreds of new moves. Instead, the whole move set is known from the beginning. It is a standard set of different stabs, swings and a roundabout hit. The different moves are executed by very simple combinations of one hit-button and different directions making it very easy to perform new moves. The challenges are presented by different animal types and battle behaviors and numbers.
+
+### Taming animals
+You can tame an animal to use it as a mount. Some animals will shy away, or some will attack you. The key to taming is finding or creating the right food to attract and befriend an animal. After befriending a mountable animal, it automatically will be your mount and behaves like one.
+
 ## Death
 ## Economy
 What is the economy of the game? How does it work?
