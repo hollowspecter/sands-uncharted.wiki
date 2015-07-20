@@ -75,7 +75,10 @@ The game does not pause while the backpack is interacted with.
 > In Zombi U the game goes on when you shuffle through your backpack, making yourself vulnerable for the environment. Screenshot taken from Zombi U http://t2thompson.com/2014/04/03/games-of-2014-zombiu/
 
 ### Cooking
-### Eating
+The player can only choose to cook on designated cooking places like campfires or stoves. It's a simple crafting system, where the player can choose to combine up to four of any food items. The cooked meal will be ready immediately. There are recipes that ensure a certain meal but when the player strays randomly from them, they always get a kitchen sink dish that is still better than eating the food items individually. That way, the player gets rewarded when following and collecting for recipes, but does not get punished, if they do not.
+
+### Eating and Starving
+When eating, the players free or last used hand is occupied by the food time. The character can eat and walk or interact in the same time. If the main character hasn't eaten for a while, they get weaker and it is reflected by their stance. They will occasionally rub their belly and will stare at food items, when they are around. If the main character stopped eating for too long, you will starve. For the effects of starvation, read the passage of [death](#death)
 ## Actions
 ### Switches and Buttons
 ### Talking
