@@ -11,14 +11,30 @@ One day and night cycle will last around 20-30 minutes, which is pretty long whe
 > Right: Australia, found by http://mackenziesebastian.tumblr.com/?og=1
 
 ### Sand storms
-Randomly sand storms can occur, making the exploration nearly impossible. Lots of fog will blur the sight, the strong wind will push all physical objects, including the main character. The player can gather and equip sand storm gear to weaken the effects.
+Randomly sand storms can occur, making the exploration nearly impossible. Lots of fog will blur the sight, the strong wind will push all physical objects, including the main character. The player can gather and equip sand storm gear to weaken the effects or hide between big objects like rocks to not get pushed away.
 [[https://s-media-cache-ak0.pinimg.com/736x/05/5a/1a/055a1a6e9683bd05ad42361b210ebac5.jpg|width = 400px]]
 > Sand storm reference by Eduardo Pena, https://www.artstation.com/artwork/desert-2bd68bc8-9f82-4679-90f6-fd156f4b95a3
 
 ## Movement
-The main character can move and 
-jumping and climbing
+The main character moves in a basic 3rd-person game-way. When they run towards climbable edges, they climb automatically without the player having to push any more keys or buttons. They can also jump to make it more fun to experience the terrain and enable platforming areas. 
+
 ### Travelling
+One main feature is traveling around. Although the player starts of with no vehicle or other aid to move around, they can obtain various mounts or vehicles.
+
+#### Mounts
+A sand ray to surf the dunes.
+[[http://vignette2.wikia.nocookie.net/hunterblade/images/1/14/Sand_Ray.jpg/revision/latest?cb=20110830024752|width=300px]]
+>A sand ray, screenshot taken from Hunter Blade, http://hunterblade.wikia.com/wiki/Sand_Ray
+
+Classic walking mounts that are as common as camels but not quite camels.
+[[https://s-media-cache-ak0.pinimg.com/736x/19/b5/b5/19b5b59a2ea716dc1c18db9f0a7c9141.jpg|width=300px]]
+>A Camel dragon by rossdraws http://rossdraws.deviantart.com/art/Some-Camel-Dragon-thing-505948381
+
+#### Vehicles
+A sand board to surf downhill, can be carried with your backpack without taking up to much space.
+[[http://i.huffpost.com/gen/1152897/images/o-SANDBOARDING-facebook.jpg|width=500px]]
+>Sanboards http://www.huffingtonpost.com/minitime/5-places-to-go-sandboarding_b_3314440.html
+
 with a mount or vehicle (you can park vehicles)
 ### Catsquirrel Companian movement
 In a side-quest the main character can find (or eat) a new best friend: a flying catsquirrel. The catsquirrel is a hybrid animal combining cats and a flying squirrel. This animal will follow you on your shoulder or in your backpack forever, unless the player chooses to use it as food just like a lot of other animals. The catsquirrel can be used as a livin boomerang, optaining light animals from far away.
