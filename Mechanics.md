@@ -112,8 +112,27 @@ Lots of the rather small story parts are told through ancient or mural art which
 The currency of the game is gold dust. All merchants accept and compensate with it. Every merchant will be marked by the merchants flag and every shop features a so called merchant sheet where all the information of the trades are on. The merchant sheet will visualize, for what resources this merchant is paying a higher and a lower price. The player can either choose to buy goods paying with gold dust or trading in with collected resources.
 
 ## Charting
+The heart of the game is to complete the map of the desert. For this, the main character has a big piece of parchment paper with them from the beginning. When the charting-mode is activated by pressing a designated button or key, the paper will be laid out by the main character in front of them and the camera will zoom in, making only the paper visible for the player.
+
+There are two modes you can paint the paper with:
+- Free Painting Mode
+- Stamping Mode
+
 ### Free painting
+In the free painting mode you have three tools:
+1. pencils
+2. brush with ink
+3. eraser
+
+When you've selected a tool, it hovers with the mouse but without a hand. Pencils do light and thin strokes while the brush is used with ink and is permanent. The player can obtain ink eraser, but they have to buy it from a merchant. The pencil strokes can always be erased.
+Also, to assist the player, there will be an undo-button where you can go back three steps.
+
+Because not every player is artistically gifted, there is a second mode.
+
 ### Stamping
+Before you can use the stamping mode, the player has to acquire stamps, although they start with a simple hill stamp. For every major and unique location like a city or a temple, there is a corresponding stamp you can buy from a nearby merchant. That way the player can complete his map gracefully.
+There will be a stamp eraser, where you can remove stamps individually, but it is very pricey for beginning players making it necessary to place them right.
+
 ### Bestiary
 ## Combat
  If there is combat or even conflict, how is this specifically modeled?
