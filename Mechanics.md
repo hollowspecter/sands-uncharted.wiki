@@ -51,12 +51,28 @@ In a side-quest the main character can find (or eat) a new best friend: a flying
 > A reference for a hybrid cat squirrel: https://www.pinterest.com/pin/310678074265311615/ (source unknown)
 
 ## Objects
-### Picking Up Objects
-### Dropping Objects
+
+This section is all about items and objects the player can interact with.
+
+### Picking up and dropping Objects
+The player can only pick up objects that he can also put in his inventory. For that measure, the player cannot pick up trivial surrounding objects like rocks, dirt or terrain decoration.
+The player can drop but not throw objects. They simply fall down and if enough player is too far away the object will be dumped out of memory and be lost. Important lost items, i.e. quest items, can be obtained from the nearest merchant in exchange of goods.
+
 ### The Inventory
-quickbuttons die man an seinem körper tragen kann
-ansonsten rucksack oder kamel taschen
-inventar rad für die sachen, die man am körper tragen kann!
+Items can only be in three different stages of inventory.
+
+**Stage 1** is one of the hands or on quick buttons. All the items in stage 1 are visible for the player (like a sword in a scabbard). 
+**Stage 2** are all the objects that are also carried on the body, but not on quick buttons. They can be placed on quick buttons using an inventory cycle, seen below. The game pauses when you activate the inventory cycle by pressing and holding a designated button.
+
+[[http://learningworksforkids.com/wp-content/uploads/items_2.jpg|width=400px]]
+> Inventory cycle on the left and quick button assignment on the right, screenshot taken from The Legend of Zelda: Twilight Princess (GameCube Version) http://learningworksforkids.com/playbooks/the-legend-of-zelda-twilight-princess/
+
+**Stage 3** is the backpack. The player automatically places objects into the backpack, if the inventory cycle is full. The interaction with the backpack is slow, so it is wise to only place items like resources or other objects the player doesn't need that often.
+The game does not pause while the backpack is interacted with.
+
+[[https://t2thompson.files.wordpress.com/2014/04/zombiu-6-600x356.jpg|width=400px]]
+> In Zombi U the game goes on when you shuffle through your backpack, making yourself vulnerable for the environment. Screenshot taken from Zombi U http://t2thompson.com/2014/04/03/games-of-2014-zombiu/
+
 ### Cooking
 ### Eating
 ## Actions
