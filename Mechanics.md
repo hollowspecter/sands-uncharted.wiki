@@ -2,9 +2,13 @@
 2. [Day and Night cycle](#day-and-night-cycle)
 3. [Sand storms](#sand-storms)
 4. [Movement](#Movement)
+
 4.1. [Traveling](#Traveling)
+
 4.1.1. [Mounts](#mounts)
+
 4.1.2. [Vehicles](#Vehicles)
+
 4.2. [Catsquirrel Companian movement](#Catsquirrel-Companian-movement)
 5. [Objects](#Objects)
 5.1. [Picking up and dropping Objects](#Picking-up-and-dropping-Objects)
