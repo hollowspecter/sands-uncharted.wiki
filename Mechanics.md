@@ -62,6 +62,7 @@ The player can drop but not throw objects. They simply fall down and if enough p
 Items can only be in three different stages of inventory.
 
 **Stage 1** is one of the hands or on quick buttons. All the items in stage 1 are visible for the player (like a sword in a scabbard). 
+
 **Stage 2** are all the objects that are also carried on the body, but not on quick buttons. They can be placed on quick buttons using an inventory cycle, seen below. The game pauses when you activate the inventory cycle by pressing and holding a designated button.
 
 [[http://learningworksforkids.com/wp-content/uploads/items_2.jpg|width=400px]]
