@@ -38,6 +38,12 @@ A sand board to surf downhill, can be carried with your backpack without taking 
 
 [[http://i.huffpost.com/gen/1152897/images/o-SANDBOARDING-facebook.jpg|width=500px]]
 >Sandboards http://www.huffingtonpost.com/minitime/5-places-to-go-sandboarding_b_3314440.html
+
+Sand gliders are the number one vehicles in Sands Uncharted, inspired by the popular series Avatar/Korra.
+
+[[http://38.media.tumblr.com/f2792d8286d4f2648a3795aa05a35039/tumblr_inline_nadebjqSkT1qzx61h.jpg|width=500px]]
+>Sand Glider in Action, screenshot taken from The Legend of Korra, http://shreeblog.tumblr.com/post/94855778035/korra-309-310-long-live-the-queen
+
 ### Catsquirrel Companian movement
 In a side-quest the main character can find (or eat) a new best friend: a flying catsquirrel. The catsquirrel is a hybrid animal combining cats and a flying squirrel. This animal will follow you on your shoulder or in your backpack forever, unless the player chooses to use it as food just like a lot of other animals. The catsquirrel can be used as a livin boomerang, optaining light animals from far away.
 
