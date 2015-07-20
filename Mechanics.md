@@ -2,28 +2,9 @@
 2. [Day and Night cycle](#day-and-night-cycle)
 3. [Sand storms](#sand-storms)
 4. [Movement](#Movement)
-
-4.1. [Traveling](#Traveling)
-
-4.1.1. [Mounts](#mounts)
-
-4.1.2. [Vehicles](#Vehicles)
-
-4.2. [Catsquirrel Companian movement](#Catsquirrel-Companian-movement)
 5. [Objects](#Objects)
-5.1. [Picking up and dropping Objects](#Picking-up-and-dropping-Objects)
-5.2. [The Inventory](#The-Inventory)
-5.3. [Cooking](#Cooking)
-5.4. [Eating and Starving](#Eating-and-Starving)
 6. [Actions](#actions)
-6.1. [Switches and Buttons](#Switches-and-Buttons)
-6.2. [Talking](#Talking)
-6.3. [Reading](#Reading)
-6.4. [Trading with merchants](#Trading-with-merchants)
 7. [Charting](#Charting)
-7.1. [Free painting](#Free-painting)
-7.2. [Stamping](#Stamping)
-7.3. [Bestiary](#Bestiary)
 8. [Combat](#Combat)
 9. [Death](#Death)
 10. [Economy](#Economy)
