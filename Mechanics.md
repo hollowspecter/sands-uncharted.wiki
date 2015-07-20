@@ -134,6 +134,8 @@ Before you can use the stamping mode, the player has to acquire stamps, although
 There will be a stamp eraser, where you can remove stamps individually, but it is very pricey for beginning players making it necessary to place them right.
 
 ### Bestiary
+The bestiary is a reference book for all the creatures in Sands Uncharted. The main character starts off with an empty book, but every time he encounters an animal, the pages will automatically be added. For every animal there are two dedicated pages. While the left side for the details on habitat, size and behavior, the right side remains with a very simplified pencil sketch. The player can choose to free paint the rest of the creature. That way, every game has its very own bestiary.
+
 ## Combat
  If there is combat or even conflict, how is this specifically modeled?
 ## Death
