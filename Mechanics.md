@@ -5,9 +5,10 @@
 5. [Objects](#objects)
 6. [Actions](#actions)
 7. [Charting](#charting)
-8. [Combat](#combat)
-9. [Death](#death)
-10. [Economy](#economy)
+8. [Orientating](#orientating)
+9. [Combat](#combat)
+10. [Death](#death)
+11. [Economy](#economy)
 
 ## Physics
 The physics will be standard with a slightly lighter gravity, making it softer to jump and slide around than reality would allow. Wind and sand simulations inspirit the dead desert to a lively space and makes moving around with sand gliders or sand boards fun.
@@ -135,6 +136,24 @@ There will be a stamp eraser, where you can remove stamps individually, but it i
 
 ### Bestiary
 The bestiary is a reference book for all the creatures in Sands Uncharted. The main character starts off with an empty book, but every time he encounters an animal, the pages will automatically be added. For every animal there are two dedicated pages. While the left side for the details on habitat, size and behavior, the right side remains with a very simplified pencil sketch. The player can choose to free paint the rest of the creature. That way, every game has its very own bestiary.
+
+## Orientating
+In order to be able to chart the lands the player has to learn to orientate himself using different techniques introduced by the game. Since the game should not be designed to frustrate the player, they are given a hint on where his last steps were and where his current position is on their map. That way, even if lost, at least they know they are not walking in circles.
+
+There are different ways to orientate in the world:
+* Using landmarks that are still visible in the distance (but only if vision is clear)
+* Using luminary like the moon, the stars, the sun and other orbs
+* Using a compass (very expensive and only late game)
+* NPC's selling knowledge, stamps and marks on your map
+
+The first one is the most obvious and simple one but all the other ones need more explanation to the player.
+These pieces of knowledge will be obtained on different stone plates. For example it's a good habit to mark a compass on your map, therefore the player needs to know the cardinal directions. If the player knows that the sun rises in the east and sets in the west, they can use this knowledge to their advantage.
+
+Furthermore they can obtain knowledge via NPC's (by paying for them) or stone plates of different stars pointing in special directions like the north star or other figures which will reveal special places like ancient cities.
+
+Once you paid for the compass, it will always appear on your map pointing it in the right direction.
+
+Also the player can pay for direct information on your map. For example they can pay to have an NPC to mark a special location on your map.
 
 ## Combat
 Combat is only against hostile creatures or people. While animals can change their mind about whether or not they want to attack you or not, depending on how aggressive you are, hostile people will always attack you.
