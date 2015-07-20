@@ -143,6 +143,12 @@ The combat system is action-based and will start as soon as an enemy is close en
 
 The main characters weapon type is a staff. Since the game is not focusing on combat and battling, the player will not learn hundreds of new moves. Instead, the whole move set is known from the beginning. It is a standard set of different stabs, swings and a roundabout hit. The different moves are executed by very simple combinations of one hit-button and different directions making it very easy to perform new moves. The challenges are presented by different animal types and battle behaviors and numbers.
 
+The main character starts of with a fairly simple wooden staff mostly for traveling and hiking uses. The player can purchase new staffs and weapons with different strengths.
+
+[[https://s-media-cache-ak0.pinimg.com/736x/c5/62/ea/c562ea6e50eecfa1045653c0ee58cbb7.jpg|width=300px]][[https://s-media-cache-ak0.pinimg.com/736x/c5/8f/57/c58f5746e926e23351b3d8f04eed0d62.jpg|width=300px]]
+>Left: By Chris Ocampo, a traveller with a staff http://chrisocampo1.blogspot.de/2010/06/more-random-stuff.html
+>Right: A dual handled blade staff, source unknown https://www.pinterest.com/pin/325525879293108299/
+
 ### Taming animals
 You can tame an animal to use it as a mount. Some animals will shy away, or some will attack you. The key to taming is finding or creating the right food to attract and befriend an animal. After befriending a mountable animal, it automatically will be your mount and behaves like one.
 
