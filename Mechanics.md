@@ -11,10 +11,10 @@
 
 ## Physics
 The physics will be standard with a slightly lighter gravity, making it softer to jump and slide around than reality would allow. Wind and sand simulations inspirit the dead desert to a lively space and makes moving around with sand gliders or sand boards fun.
-The sand simulation will be implemented with a flowmap making it similar to water. Moving around the sand will leave tracks that get blurred over time.
+The sand simulation will be implemented with a flow map making it similar to water. Moving around the sand will leave tracks that get blurred over time.
 
 ### Day and Night cycle
-One day and night cycle will last around 20-30 minutes, which is pretty long when assuming that the player will player about 1-2 hours per session, while the day takes about two thirds of one period. The long cycle will give the player a sense of vastness of the desert and the unimportance of themselves. Also a longer period makes the most special moments of a daycycle even more memorable, especially in unsual locations.
+One day and night cycle will last around 20-30 minutes, which is pretty long when assuming that the player will player about 1-2 hours per session, while the day takes about two thirds of one period. The long cycle will give the player a sense of vastness of the desert and the unimportance of themselves. Also a longer period makes the most special moments of a day cycle even more memorable, especially in unusual locations.
 
 [[https://s-media-cache-ak0.pinimg.com/736x/d3/db/a0/d3dba0c033700a1c7d5c3f9964b8a065.jpg|width=300px]]
 [[https://s-media-cache-ak0.pinimg.com/736x/56/1d/3f/561d3f2d494a197e73e778627851cd3b.jpg|width=300px]]
@@ -48,15 +48,15 @@ Classic walking mounts that are as common as camels but not quite camels.
 A sand board to surf downhill, can be carried with your backpack without taking up to much space.
 
 [[http://i.huffpost.com/gen/1152897/images/o-SANDBOARDING-facebook.jpg|width=500px]]
->Sandboards http://www.huffingtonpost.com/minitime/5-places-to-go-sandboarding_b_3314440.html
+>Sand boards http://www.huffingtonpost.com/minitime/5-places-to-go-sandboarding_b_3314440.html
 
 Sand gliders are the number one vehicles in Sands Uncharted, inspired by the popular series Avatar/Korra.
 
 [[http://38.media.tumblr.com/f2792d8286d4f2648a3795aa05a35039/tumblr_inline_nadebjqSkT1qzx61h.jpg|width=500px]]
 >Sand Glider in Action, screenshot taken from The Legend of Korra, http://shreeblog.tumblr.com/post/94855778035/korra-309-310-long-live-the-queen
 
-### Catsquirrel Companian movement
-In a side-quest the main character can find (or eat) a new best friend: a flying catsquirrel. The catsquirrel is a hybrid animal combining cats and a flying squirrel. This animal will follow you on your shoulder or in your backpack forever, unless the player chooses to use it as food just like a lot of other animals. The catsquirrel can be used as a livin boomerang, optaining light animals from far away.
+### Cat-squirrel Companion movement
+In a side-quest the main character can find (or eat) a new best friend: a flying catsquirrel. The catsquirrel is a hybrid animal combining cats and a flying squirrel. This animal will follow you on your shoulder or in your backpack forever, unless the player chooses to use it as food just like a lot of other animals. The cat-squirrel can be used as a living boomerang, obtaining light animals from far away.
 
 [[https://s-media-cache-ak0.pinimg.com/736x/50/90/ac/5090ac08d4deaa5b467fb3c782e35474.jpg|]]
 > A reference for a hybrid cat squirrel: https://www.pinterest.com/pin/310678074265311615/ (source unknown)
@@ -96,11 +96,21 @@ The player can only choose to cook on designated cooking places like campfires o
 
 ### Eating and Starving
 When eating, the players free or last used hand is occupied by the food time. The character can eat and walk or interact in the same time. If the main character hasn't eaten for a while, they get weaker and it is reflected by their stance. They will occasionally rub their belly and will stare at food items, when they are around. If the main character stopped eating for too long, you will starve. For the effects of starvation, read the passage of [death](#death)
+
 ## Actions
-### Switches and Buttons
+Actions are usually performed in two different ways:
+1. Pressing the designated action button to open doors or other
+2. Using an item (i.e. your staff to hit things like big levers)
+
 ### Talking
+There is no real talking in this game, all the communication is non-verbal accompanied by sounds.
+
 ### Reading
+Lots of the rather small story parts are told through ancient or mural art which are large enough to read from afar. For better reading or examining smaller objects there is a designated button to smoothly zoom in, but without leaving the 3rd person perspective.
+
 ### Trading with merchants
+The currency of the game is gold dust. All merchants accept and compensate with it. Every merchant will be marked by the merchants flag and every shop features a so called merchant sheet where all the information of the trades are on. The merchant sheet will visualize, for what resources this merchant is paying a higher and a lower price. The player can either choose to buy goods paying with gold dust or trading in with collected resources.
+
 ## Charting
 ### Free painting
 ### Stamping
