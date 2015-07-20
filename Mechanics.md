@@ -66,10 +66,10 @@ In a side-quest the main character can find (or eat) a new best friend: a flying
 This section is all about items and objects the player can interact with.
 
 There are four different kinds of objects in Sands Uncharted:
-1.  Weapons
-2.  Resources
-3.  Food
-4.  Misc (i.e. Quest items)
+* Weapons
+* Resources
+* Food
+* Misc (i.e. Quest items)
 
 ### Picking up and dropping Objects
 The player can only pick up objects that he can also put in his inventory. For that measure, the player cannot pick up trivial surrounding objects like rocks, dirt or terrain decoration.
