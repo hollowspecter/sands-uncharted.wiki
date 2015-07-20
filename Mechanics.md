@@ -6,7 +6,6 @@
 6. [Orientating](#orientating)
 7. [Combat](#combat)
 8. [Death](#death)
-9. [Economy](#economy)
 
 ## 1. Physics
 The physics will be standard with a slightly lighter gravity, making it softer to jump and slide around than reality would allow. Wind and sand simulations inspirit the dead desert to a lively space and makes moving around with sand gliders or sand boards fun.
@@ -170,5 +169,4 @@ The main character starts of with a fairly simple wooden staff mostly for travel
 You can tame an animal to use it as a mount. Some animals will shy away, or some will attack you. The key to taming is finding or creating the right food to attract and befriend an animal. After befriending a mountable animal, it automatically will be your mount and behaves like one.
 
 ## 8. Death
-## 9. Economy
-What is the economy of the game? How does it work?
+vignette effect, darker, character breaks down, camera swirls up, you wake up at a new random location: saved by a npc, dragged around by an animal, locked down by barbarians and so on
