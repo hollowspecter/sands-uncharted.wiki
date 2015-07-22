@@ -21,3 +21,5 @@ Through regular contact with his client, the character might uncover the true, n
 
 The greater plot of the game is introduced to the player through a written contract letter, tucked away in his backpack. It explains the characters background and his motivation to venture into the desert.
 
+##Story Events
+The Events of the Story
