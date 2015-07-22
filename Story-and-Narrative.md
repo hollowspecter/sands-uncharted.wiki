@@ -15,8 +15,9 @@ This calls for a mostly arbitrary story pattern, which can be experienced in alm
 Of course certain points in the story form a string of events, which can only be experienced in a set order.
 
 ##Overarching Plot
-The main character is an explorer, sent out to draw a map of a vast and unknown desert yet to have been explored. Accepting the offer from an unknown client out of sheer scientific curiosity, the character set off into the sands.
-The client however is a member of the imperial council, striving to exploit the yet to be determined resources that lie in the desert. The Player can 
+The main character is an explorer, sent out to draw a map of a vast and unknown desert yet to have been explored. The offer appeared to be a pure research project, so driven by scientific curiosity, the character accepted and set off into the sands.
+The client however is a member of the imperial council, striving to exploit the yet to be determined resources that lie in the desert.
+Through regular contact with his client, the character might uncover the true, non-scientific objective of his client. He might then decide to go against the wishes of his client, or simply go along with it.
 
-The greater plot of the game is introduced to the player through a roll of parchment, tucked away in his backpack. It explains the characters background and his motivation to venture into the desert.
+The greater plot of the game is introduced to the player through a written contract letter, tucked away in his backpack. It explains the characters background and his motivation to venture into the desert.
 
