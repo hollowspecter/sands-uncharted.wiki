@@ -12,7 +12,6 @@
 * [[Worldsections|Worldsections]]
 * [[Interface|Interface]]
     * [[Visual System|Visual System]]
-    * [[Control System]]
     * [[Audio|Audio]]
     * [[Help System|Help System]]
 * [[Technical|Technical]]
