@@ -1,10 +1,10 @@
 * [[Home|Home]]
 * [[Game Overview|Game Overview]]
-* [[Gameplay and Mechanics|Gameplay and Mechanics]]
+* Gameplay and Mechanics
     * [[Gameplay|Gameplay]]
     * [[Mechanics|Mechanics]]
     * [[Replaying and Saving|Replaying and Saving]]
-* [[Story, Setting and Character]]
+* Story, Setting and Character
     * [[Story and Narrative]]
     * [[Gameworld]]
     * [[Characters]]
