@@ -1,1 +1,1 @@
-# Interface
+All in all, the interface will be as invisible as possible. That way, we want to ensure that the player can immerge fully. The consequence is, that the game must be very easy to control and understand, because the game will not help him with too many visual cues. He must orientate himself: no mini map or pathways.
