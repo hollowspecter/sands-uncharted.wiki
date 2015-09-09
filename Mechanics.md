@@ -169,4 +169,8 @@ The main character starts of with a fairly simple wooden staff mostly for travel
 You can tame an animal to use it as a mount. Some animals will shy away, or some will attack you. The key to taming is finding or creating the right food to attract and befriend an animal. After befriending a mountable animal, it automatically will be your mount and behaves like one.
 
 ## 8. Death
-vignette effect, darker, character breaks down, camera swirls up, you wake up at a new random location: saved by a npc, dragged around by an animal, locked down by barbarians and so on
+In case the player dies, the time will stop and only the player is slowly breaking down accompanied by various camera effects, i.e. a vignette effect and darker colors.
+Then the camera will swirl up and down again, communicating the player that time has passed and that they might be in a different location then before. Now there are different scenarios where the player can be found again:
+* The character was saved by an NPC and you wake up in their house or barn
+* The character was dragged around by an animal somewhere random
+* The character was mugged by barbarians and locked down, but they have a chance to regain their stuff
