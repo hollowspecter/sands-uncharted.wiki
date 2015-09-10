@@ -7,7 +7,7 @@
 
 ## Vision Statement
 
-The deserts are known to be one of the most life-threatening areas of land. With little to no vegetation, whether it is a dry or frozen, deserts are hostile to almost every form of life. Sand Uncharted starts off with the main character finding themselves in the middle of nowhere, with no clues or inventory other than their pen, a large piece of parchment and a letter stating that it is their duty to map this unknown desert.  
+The deserts are known to be one of the most life-threatening areas of land. With little to no vegetation, whether it is a dry or frozen, deserts are hostile to almost every form of life. Sand Uncharted starts with the main character Nima on a ship just arriving at the Coast of the Sandy Continent called Tiniri Desert, with no clues or inventory other than their pen, a large piece of parchment and a letter stating that it is her duty to map this unknown desert and return to this place in ten days to meet with a certain royal messenger.
 
 This sole mission is the drive to explore and travel the vast lands of different deserts and its cultures through day and night. The game will star Nomads and moving cities, rich cultures and outcasts and a variety of ocean-inspired and sometimes hostile fauna.
 
@@ -26,7 +26,7 @@ In order to survive, the protagonist has to trade with merchants and fight off c
 * Global illumination and the day-night-cycle will change the lighting of the desert every hour
 * Flee, fight off or tame the animal life
 * The game will play around with the contrast between the ocean and sea life and the desert
-* The world will be procedurally generated so no map will be alike
+* The world will be procedurally generated so no map or playthrough will be alike
 * Advanced sand simulation
 * No interface or HUD: The inventory will be visible on the characters body all the time
 
