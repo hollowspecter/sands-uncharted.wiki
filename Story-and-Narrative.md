@@ -1,10 +1,10 @@
 # Story and Narrative
 
-1. [Challenge](#Challenge)
-2. [Story Pattern](#Story-Pattern)
-3. [Prologue](#Prologue)
-4. [Story](#Story)
-5. [Story Events](#Story-Events)
+1. [Challenge](#challenge)
+2. [Story Pattern](#story-pattern)
+3. [Prologue](#prologue)
+4. [Story](#story)
+5. [Story Events](#story-events)
 
 ## Challenge
 Sands Uncharted presents a difficult challenge, starring an extremely emergent game progression due to its procedurally generated, persistent open world.
