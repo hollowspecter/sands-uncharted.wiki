@@ -7,7 +7,7 @@
 * Story, Setting and Character
     * [[Story and Narrative]]
     * [[Gameworld]]
-    * [[Characters]]
+    * [[Characters and Tribes]]
     * [[Wildlife]]
 * [[Worldsections|Worldsections]]
 * [[Interface|Interface]]
