@@ -1,3 +1,5 @@
+1. [Main Character Nima](#main-character-nima)
+
 ## Main Character Nima
 
 The explorer and traveling scholar Nima is sent out by The Empire to chart the mysterious Sandy Continent, more specifically the Tiniri Desert. Since this particular target has never been sought out successfully for the Empress, a lot of trust and hope is put onto Nima. She is a brave woman, whose descent does not seem to stray to far away from the original inhabitants of the Tiniri desert. She is armed with a good eye and a lasting memory. Paired with her skilled and quick hands, she makes a perfect scout for The Empire.
