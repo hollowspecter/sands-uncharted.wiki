@@ -1,5 +1,3 @@
-# Story and Narrative
-
 1. [Challenge](#challenge)
 2. [Story Pattern](#story-pattern)
 3. [Prologue](#prologue)
