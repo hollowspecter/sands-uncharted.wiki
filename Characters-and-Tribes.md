@@ -22,6 +22,7 @@ The following List is not complete.
 ## The Ancient Wanderers
 [[http://raulbussot.com/wp-content/uploads/2013/05/Scarab-300x210.jpg|width=300px]]
 > A sketch of a scarab http://raulbussot.com/?attachment_id=216
+
 The Wanderers are a well respected Clan of nomadic Traders. Their life is centered around a huge and ancient scarab, on whose back the Village center has been built.
 Those, who can not find a space on the scarab follow along to form a Caravan.
 They form the biggest trade line connecting the other Clans, wandering endlessly from one corner of the Desert to another.
