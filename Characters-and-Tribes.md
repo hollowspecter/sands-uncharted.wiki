@@ -1,8 +1,6 @@
-# Characters
+## Main Character Nima
 
-# Nima
-
-verschiedene masken pro dorf/familie, muss evtl masken kaufen, damit hat man ganz viele menschen auf einmal
+The explorer and traveling scholar Nima is sent out by The Empire to chart the mysterious Sandy Continent, more specifically the Tiniri Desert. Since this particular target has never been sought out successfully for the Empress, a lot of trust and hope is put onto Nima. She is a brave woman, whose descent does not seem to stray to far away from the original inhabitants of the Tiniri desert. She is armed with a good eye and a lasting memory. Paired with her skilled and quick hands, she makes a perfect scout for The Empire.
 
 # The Empire
 These characters are part of or work for the Empire, a country on the Northern Continent, ruled by the Empress. The country has seen enormous economic growth due to new engineering advancements and as it is slowly eating up its own resources, it is already hungering for new lands to exploit.
@@ -24,12 +22,12 @@ The following List is not complete.
 ## The Ancient Wanderers
 The Wanderers are a well respected Clan of nomadic Traders. Their life is centered around a huge and ancient scarab, on whose back the Village center has been built.
 Those, who can not find a space on the scarab follow along to form a Caravan.
-They form the biggest tradeline connecting the other Clans, wandering endlessly from one corner of the Desert to another.
+They form the biggest trade line connecting the other Clans, wandering endlessly from one corner of the Desert to another.
 
 ## The Shark Clan
-The Desert Sharks are vicious predators that hunt in packs, swimming through the Dunes of the Sand Ocean. Many a traveller has been surprised by those beasts and only a well guarded caravan would stand a chance if a whole pack was to attack.
+The Desert Sharks are vicious predators that hunt in packs, swimming through the Dunes of the Sand Ocean. Many a traveler has been surprised by those beasts and only a well guarded caravan would stand a chance if a whole pack was to attack.
 The Shark Clan however, has chosen those beasts as their guardian animal.
-A clan of bandits and thieves, they send out hunting parties to attack those travelling the sands.
+A clan of bandits and thieves, they send out hunting parties to attack those traveling the sands.
 
 ## The Turtle Mountain
 Like the turtle which retreats into its shell when in danger, the Turtle Clan lives in a sturdy cave stronghold in the so called Turtle Mountain. A defensive and wary clan, they dislike outsiders moving within their area of control. 
