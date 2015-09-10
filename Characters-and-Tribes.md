@@ -1,4 +1,6 @@
 1. [Main Character Nima](#main-character-nima)
+2. [The Empire](#the-empire)
+3. [The Tribes](#the-tribes)
 
 ## Main Character Nima
 
