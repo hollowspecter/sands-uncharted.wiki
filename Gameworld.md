@@ -21,13 +21,16 @@ The setting of Sands Uncharted is namely the Tiniri desert which is part of the 
 ## Arabian desert
 
 _Inspired by several Arabian deserts_
-[http://blog.sevenponds.com/wp-content/uploads/2012/09/Arabian-Desert-1.jpg|width=400px]
+[[http://blog.sevenponds.com/wp-content/uploads/2012/09/Arabian-Desert-1.jpg|width=400px]]
+> http://blog.sevenponds.com/a-right-of-passage/%E2%80%A8%E2%80%A8%E2%80%A8our-ongoing-funeral-songs-the-film-sheltering-sky/attachment/arabian-desert-1
 
 The Arabian desert features huge dunes, hot days and cold nights and nearly no flora. It does also have areas of little to no sand dunes, making it a very harsh desert to travel through. It is haunted by sand storms regularly.
 
 ## Sonoran desert
 
 _Inspired by the Sonoran Desert in North America/Mexico_
+[[https://s3.amazonaws.com/conservancyImages/310ae60e-cb34-43fa-8d35-8b6e739e09042503083916977465328.jpg|width=400px]]
+> http://www.mcdowellsonoran.org/content/pages/aboutUs#sthash.4UMAC7Ac.dpbs
 
 The Sonoran desert is an extremely hot desert with a wide variety of flora. It features wild cactus and lots of low bushes. The landscape features lots of high very rocky mountain ranges and a sea, which has a very low elevation.
 Different kinds of deers and sheep live in that area.
