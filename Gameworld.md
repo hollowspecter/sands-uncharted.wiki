@@ -16,7 +16,24 @@ The setting of Sands Uncharted is namely the Tiniri desert which is part of the 
 
 ## Savannah
 
+[[http://media.kunst-fuer-alle.de/img/37/m/37_68340.jpg|width=400px]]
+> http://www.kunst-fuer-alle.de/deutsch/kunst/kuenstler/kunstdruck/profimedia-%28f1-online%29/24061/1/407961/australien-steppe-wueste-gras-hitze-sand-rot-berg-ayers-rock-duerre-straeucher-gruen-landschaft-savanne/
+
+The savannah is identified by its rich flora and fauna inspired by the African savannahs. Due to its lack of sand it is harder to travel by sand vehicles. Nevertheless it is the perfect area to hunt and tame mounts.
+
+## Salt desert
+
+[[https://c1.staticflickr.com/1/48/138723493_6782d0dc64_b.jpg|width=400px]]
+> https://www.flickr.com/photos/lagodigarda/138723493
+
+The salt desert areas are fairly small and distinguished by the bright and almost geometrically placed salt plates.
+
 ## The Shore / Coastal desert
+
+[[http://www.ibeautifulphotography.com/wp-content/uploads/2015/09/The-Namib-is-a-coastal-desert-in-southern-Africa3.jpg|width=400px]]
+> http://www.ibeautifulphotography.com/2015/09/05/the-namib-is-a-coastal-desert-in-southern-africa/
+
+The shore is the first biome every player will arrive at, using a row boat. The player will start at a wide sandy shore with lots of fog both on the water and on the land, making it impossible to find this spot again unless it is marked in the map. The coastal desert is a flat desert with very low dunes and smooth sand.
 
 ## Arabian desert
 
@@ -34,4 +51,3 @@ _Inspired by the Sonoran Desert in North America/Mexico_
 
 The Sonoran desert is an extremely hot desert with a wide variety of flora. It features wild cactus and lots of low bushes. The landscape features lots of high very rocky mountain ranges and a sea, which has a very low elevation.
 Different kinds of deers and sheep live in that area.
-
