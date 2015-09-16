@@ -7,7 +7,7 @@
 ## Challenge
 Sands Uncharted presents a difficult challenge, starring an extremely emergent game progression due to its procedurally generated, persistent open world.
 The player is free to engage in story events or refuse to do so and can experience the story events in almost any order.
-They might never experience certain parts of the story, because they never visit a location or the event was only available during for a certain time period.
+They might never experience certain parts of the story, because they never visit a location or the event was only available for a certain time period.
 In any of these cases, the player should be presented with a sensible continuation of his own personal story, no matter how they progress through the games story.
  
 
